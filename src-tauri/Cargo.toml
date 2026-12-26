@@ -1,0 +1,27 @@
+[package]
+name = "aura-music"
+version = "1.0.0"
+description = "Aura Music — 轻玻璃拟态桌面音乐播放器"
+authors = ["Aura Music"]
+edition = "2021"
+
+[lib]
+name = "aura_music_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

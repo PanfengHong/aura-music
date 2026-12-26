@@ -1,0 +1,20 @@
+
+> aura-music@1.0.0 tauri:dev
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching D:\Project\Music\src-tauri for changes...
+
+> aura-music@1.0.0 dev
+> vite
+
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 1.41s
+[31merror when starting dev server:
+Error: Port 1420 is already in use
+    at Server.onError (file:///D:/Project/Music/node_modules/vite/dist/node/chunks/dep-Cohbwjf9.js:25342:18)
+    at Server.emit (node:events:519:28)
+    at emitErrorNT (node:net:1977:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m
+[1m[92m     Running[0m `target\debug\aura-music.exe`
+       Error The "beforeDevCommand" terminated with a non-zero status code.
